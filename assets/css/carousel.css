@@ -1,0 +1,277 @@
+/****** Carousel Styling ******/
+
+.carousel {
+	--carousel-mb: 4rem;
+	--carousel-main-img-width: 68%;
+	--carousel-main-img-height: 90%;
+	--carousel-main-img-right: 16%;
+	
+	--carousel-bg-img-width: 25vw;
+	--carousel-bg-img-height: 11vw;
+	--carousel-bg-img-top: 12%;
+
+	--carousel-left-most-bg-img-right: 58.9%;
+		
+	--carousel-dots-container-bottom: 0;
+	--carousel-dots-size: .5vw;
+}
+
+.carousel {
+	position: relative;
+	width: 100%;
+	margin-bottom: var(--carousel-mb);
+}
+
+.carousel > img {
+	opacity: 0;
+	width: 75%;
+}
+
+.carousel-image-container img,
+.carousel-dots-container span {
+	animation-duration: 10s;
+	animation-timing-function: ease-in;
+	animation-iteration-count: infinite;
+}
+
+/* **Carousel Image Styling** */
+.carousel-image-container img {
+	position: absolute;
+	cursor: pointer;
+	border-radius: 5px;
+	width: var(--carousel-main-img-width);
+}
+
+.carousel-image-container img:nth-child(1) {
+	animation-name: slide1;
+}
+
+.carousel-image-container img:nth-child(2) {
+	animation-name: slide2;
+}
+
+.carousel-image-container img:nth-child(3) {
+	animation-name: slide3;
+}
+
+.carousel-image-container img:nth-child(4) {
+	animation-name: slide4;
+}
+
+.carousel-image-container:hover > img,
+.carousel-image-container:hover + .carousel-dots-container span {
+	animation-play-state: paused;
+}
+
+
+/* **Carousel Dots Styling** */
+.carousel-dots-container {
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	position: absolute;
+	bottom: var(--carousel-dots-container-bottom);
+}
+
+.carousel-dots-container span {
+	width: var(--carousel-dots-size);
+	height: var(--carousel-dots-size);
+	margin: 0 var(--carousel-dots-size);
+	border: 2px solid white;
+	border-radius: 50%;
+}
+
+.carousel-dots-container span:nth-child(1) {
+	animation-name: dot1;
+}
+
+.carousel-dots-container span:nth-child(2) {
+	animation-name: dot2;
+}
+
+.carousel-dots-container span:nth-child(3) {
+	animation-name: dot3;
+}
+
+
+/* Carousel Images Animations */
+@keyframes slide1 {
+
+	0%,
+	15%,
+	85%,
+	100% {
+		width: var(--carousel-main-img-width);
+		height: var(--carousel-main-img-height);
+		right: var(--carousel-main-img-right);
+		top: 0;
+		z-index: 100;
+	}
+
+	25%,
+	45%,
+	55%,
+	75% {
+		width: var(--carousel-bg-img-width);
+		height: var(--carousel-bg-img-height);
+		right: var(--carousel-left-most-bg-img-right);
+		top: var(--carousel-bg-img-top);
+		z-index: -1;
+	}
+
+	55%,
+	75% {
+		right: 0;
+	}
+
+
+}
+
+@keyframes slide2 {
+
+	0%,
+	15%,
+	85%,
+	55%,
+	75%,
+	100% {
+		width: var(--carousel-bg-img-width);
+		height: var(--carousel-bg-img-height);
+		right: 0;
+		top: var(--carousel-bg-img-top);
+		z-index: -1;
+	}
+
+	25%,
+	45% {
+		width: var(--carousel-main-img-width);
+		height: var(--carousel-main-img-height);
+		right: var(--carousel-main-img-right);
+		top: 0;
+		z-index: 100;
+	}
+
+	50%,
+	55% {
+		z-index: -1;
+	}
+
+	55%,
+	75% {
+		right: var(--carousel-left-most-bg-img-right);
+	}
+}
+
+@keyframes slide3 {
+
+	0%,
+	15%,
+	25%,
+	45%,
+	85%,
+	100% {
+		width: var(--carousel-bg-img-width);
+		height: var(--carousel-bg-img-height);
+		right: var(--carousel-left-most-bg-img-right);
+		top: var(--carousel-bg-img-top);
+		z-index: -1;
+	}
+
+	25%,
+	45% {
+		right: 0;
+	}
+
+	55%,
+	75% {
+		width: var(--carousel-main-img-width);
+		height: var(--carousel-main-img-height);
+		right: var(--carousel-main-img-right);
+		top: 0;
+		z-index: 100;
+	}
+}
+
+
+/* Carousel Indicators Animations */
+@keyframes dot1 {
+
+	0%,
+	24%,
+	85%,
+	100% {
+		background-color: white;
+	}
+
+	25%,
+	84% {
+		background-color: transparent;
+	}
+}
+
+@keyframes dot2 {
+
+	0%,
+	24%,
+	55%,
+	100% {
+		background-color: transparent;
+	}
+
+	25%,
+	54% {
+		background-color: white;
+	}
+}
+
+@keyframes dot3 {
+
+	0%,
+	54%,
+	85%,
+	100% {
+		background-color: transparent;
+	}
+
+	55%,
+	84% {
+		background-color: white;
+	}
+}
+
+
+
+/* ****Tablet Devices**** */
+@media (max-width: 991px) {
+	.carousel {
+		--carousel-mb: 7vw;
+		--carousel-main-img-width: 75%;
+		--carousel-main-img-height: 100%;
+		--carousel-main-img-right: 13.5%;
+
+		--carousel-bg-img-width: 30vw;
+		--carousel-bg-img-height: 16vw;
+		--carousel-bg-img-top: 17%;
+
+		--carousel-left-most-bg-img-right: 64.7%;
+
+		--carousel-dots-size: 1vw;
+		--carousel-dots-container-bottom: -3.4vw; 
+
+	}
+}
+
+
+/* ****Mobile Devices**** */
+@media (max-width: 767px) {
+	.carousel {
+		--carousel-mb: 11vw;
+		--carousel-bg-img-width: 35vw;
+		--carousel-bg-img-height: 16vw;
+
+		--carousel-left-most-bg-img-right: 58.7%;
+		
+		--carousel-dots-container-bottom: -4.5vw;
+	}
+}
+

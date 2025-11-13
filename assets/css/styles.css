@@ -1,0 +1,917 @@
+@import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;600;900&display=swap');
+
+:root {
+	--main-dark-bg-color: #121212;
+	--main-dark-secondary-bg-color: #303030;
+	--font-family: 'M PLUS Rounded 1c', sans-serif;
+	--dark-text-color: white;
+	--dark-secondary-text-color: rgb(224, 110, 68);
+
+	--test-border: 1px solid white;
+}
+
+/*====== Common Styling ======*/
+
+html {
+	box-sizing: border-box;
+	overflow-x: hidden;
+	scroll-behavior: smooth;
+	font-size: 62.5%;
+}
+
+body {
+	background-color: var(--main-dark-bg-color);
+	color: var(--dark-text-color);
+	font-family: var(--font-family);
+	margin: 0;
+	padding: 0;
+}
+
+a {
+	text-decoration: none;
+	color: var(--dark-text-color);
+}
+
+p {
+	white-space: nowrap;
+	overflow: hidden;
+}
+
+ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+i {
+	cursor: pointer;
+	color: rgb(160, 160, 160);
+}
+
+/* style scrollbar */
+::-webkit-scrollbar {
+	width: 0.3vw;
+}
+
+::-webkit-scrollbar-thumb {
+	border-radius: 10px;
+	background-color: var(--dark-secondary-text-color);
+}
+
+/* style sliders */
+input[type="range"] {
+	border-radius: 5px;
+	height: 0.6vh;
+	outline: none;
+	background: #e95420;
+	position: relative;
+	appearance: none;
+	-moz-appearance: auto;
+}
+
+input[type="range"]:hover {
+	opacity: 0.6;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+	position: static;
+	-webkit-appearance: none;
+	appearance: none;
+	background-color: #676774;
+	width: 2vh;
+	height: 2vh;
+	border: 2px solid white;
+	border-radius: 50%;
+	cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-thumb:active {
+	background-color: #e95420;
+}
+
+.mobile-queue-close-icon,
+.mobile-panel-utilities {
+	display: none;
+}
+
+
+
+/****** Navigation Bar Styling ******/
+nav {
+	--nav-banner-logo-size: 3.5vw;
+	--nav-height: 5vw;
+	--nav-padding: 0 4vw 2.4vw;
+	--nav-icon-size: 1.04vw;
+	--right-nav-item-ml: 1.92vw;
+	--left-nav-item-mr: 3.2vw;
+	--left-nav-item-font-size: 0.8vw;
+
+	--nav-search-bar-width: 20vw;
+	--nav-search-bar-height: 2.1vw;
+	--nav-search-bar-padding: 0 0.5vw;
+	--nav-search-bar-font-size: 0.72vw;
+
+	--nav-search-input-width: 80%;
+
+	--nav-user-profile-size: 2.25vw;
+}
+
+nav {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	height: var(--nav-height);
+	display: flex;
+	justify-content: space-between;
+	padding: var(--nav-padding);
+	z-index: 1000;
+	background: linear-gradient(var(--main-dark-bg-color) 60%, #12121221 90%, #12121200);
+}
+
+
+.sub-nav {
+	display: flex;
+	align-items: center;
+}
+
+.sub-nav i {
+	font-size: var(--nav-icon-size);
+}
+
+.right-nav-item { 
+	margin-left: var(--right-nav-item-ml);
+}
+
+.left-nav-item {
+	margin-right: var(--left-nav-item-mr);
+	font-size: var(--left-nav-item-font-size);
+}
+
+.left-nav-item:hover {
+	text-decoration: underline;
+}
+
+/* banner logo */
+#studio-banner-logo {
+	margin: 0;
+	border-radius: 50%;
+	width: var(--nav-banner-logo-size);
+	height: var(--nav-banner-logo-size);
+}
+
+/* navigation search bar */
+.search-bar {
+	width: var(--nav-search-bar-width);
+	height: var(--nav-search-bar-height);
+	padding: var(--nav-search-bar-padding);
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	border-radius: 50px;
+	background-color: var(--main-dark-secondary-bg-color);
+}
+
+.search-bar i,
+.search-bar input[type="text"] {
+	font-size: var(--nav-search-bar-font-size);
+}
+
+.search-bar input[type="text"] {
+	width: var(--nav-search-input-width);
+	padding: 0;
+	border: none;
+	background-color: var(--main-dark-secondary-bg-color);
+	color: var(--dark-text-color);
+	font-weight: 600;
+}
+
+.search-bar input[type="text"]:focus {
+	outline: none;
+}
+
+/* navigation user profile picture */
+.user-profile {
+	width: var(--nav-user-profile-size);
+	height: var(--nav-user-profile-size);
+}
+
+.user-profile img{
+	width: 100%;
+	height: 100%;
+	border-radius: 50%;
+}
+
+
+/****** Menu Styling ******/
+.menu-container {
+	--menu-right: 0.2vw;
+	--menu-item-width: 8vw;
+	--menu-item-padding: 0 0.5vw;
+	--menu-item-hover-bg: #c5c5c5;
+	--menu-item-div-height: 2vw;
+	--menu-item-div-pl: 1vw;
+	--menu-item-font-size: 0.6vw;
+	--menu-item-font-color: black;
+}
+
+.menu-container {
+	position: absolute;
+	right: var(--menu-right);
+	width: auto;	
+	height: auto;
+	background-color: #f0ebeb;
+	display: none;
+	z-index: 500;
+}
+
+.menu-item {
+	width: var(--menu-item-width);
+	height: auto;
+	padding: var(--menu-item-padding);
+	transition: 0.3s ease-in-out;
+	cursor: pointer;
+}
+
+.menu-item:hover {
+	background-color: var(--menu-item-hover-bg);
+}
+
+.menu-item div {
+	width: auto;
+	height: var(--menu-item-div-height);
+	display: flex;
+	align-items: center;
+	padding-left: 1vw;
+	border-bottom: 1px solid rgb(155, 154, 154);
+}
+
+.menu-item:last-child div {
+	border-bottom: 0;
+}
+
+.menu-item p {
+	color: var(--menu-item-font-color);
+	font-size: var(--menu-item-font-size);
+	font-weight: 600;
+	margin: 0;
+}
+
+
+/****** Thumbnail styling ******/
+.thumbnail {
+	--thumbnail-play-btn-color: white;
+	--thumbnail-blur: 1px;
+	--thumbnail-bg-color: #9c5d4067;
+	--thumbnail-audio-width: 10.4vw;
+	--thumbnail-audio-ml: 7.5vw;
+
+	position: relative;
+}
+
+.thumbnail img,
+.overlay {
+	width: 100%;
+	height: 100%;
+}
+
+.overlay {
+	position: absolute;
+	top: 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	overflow: hidden;
+	opacity: 0;
+	transition: 0.3s ease-in-out;
+	border-radius: 5px;
+}
+
+.overlay i {
+	color: var(--thumbnail-play-btn-color);
+}
+
+.thumbnail:hover > img {
+	filter: blur(var(--thumbnail-blur));
+}
+
+.thumbnail:hover .overlay {
+	background-color: var(--thumbnail-bg-color);
+}
+
+.thumbnail:hover > .overlay {
+	opacity: 1;
+}
+
+.overlay audio {
+	position: absolute;
+	width: var(--thumbnail-audio-width);
+	margin-left: var(--thumbnail-audio-ml);
+	opacity: 0;
+}
+
+
+
+/****** Card styling ******/
+.card-container {
+	--card-info-width: 60%;
+	--card-info-margin: 0 1vw;
+	--card-info-title-font-size: 1vw;
+	--card-menu-top: 2vh;
+
+	display: flex;
+	justify-content: space-between;
+	width: 100%;
+}
+
+.card-item {
+	display: flex;
+}
+
+.card-info {
+	width: var(--card-info-width);
+	margin: var(--card-info-margin);
+}
+
+.card-info p {
+	margin: 0;
+}
+
+.card-info p:nth-child(1) {
+	font-weight: 600;
+	font-size: var(--card-info-title-font-size);
+}
+
+.card-utility {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+/* menu styles for latest release section */
+.card-utility i:focus~.menu-container {
+	display: block;
+}
+
+.card-utility .menu-container {
+	top: var(--card-menu-top);
+}
+
+
+
+/****** Main Content Styling ******/
+#content {
+	--main-content-width: 87%;
+	--main-content-margin: 7.5vw auto;
+
+	width: var(--main-content-width);
+	margin: var(--main-content-margin);
+	display: flex;
+}
+
+
+/****** Main Section Styling ******/
+main {
+	--main-section-width: 70%;
+	--main-section-sub-section-mb: 4%;
+	--main-section-sub-section-h2-font-size: 1.4vw ;
+	--main-section-sub-section-h2-mb: 2vh;
+
+	width: var(--main-section-width);
+}
+
+main section {
+	margin-bottom: var(--main-section-sub-section-mb);
+}
+
+main section h2 {
+	font-size: var(--main-section-sub-section-h2-font-size);
+	font-weight: 900;
+	margin-bottom: var(--main-section-sub-section-h2-mb);
+}
+
+
+/****** Aside Styling ******/
+aside {
+	--aside-width: 22%;
+	--aside-height: 100%;
+	--aside-right: 7.5vw;
+	--aside-position: fixed;
+	
+	--aside-sub-section-mb: 5vh;
+	--aside-sub-section-last-child-pb: 30vh;
+
+	--aside-header-pb: 1.5vw;
+	--aside-header-h1-font-size: 1.4vw;
+	--aside-list-item-mb: 1.5vw;
+	--aside-list-item-padding: 0 1vw;
+	--aside-list-item-sub-info-font-size: 0.7vw;
+	--aside-list-item-thumbnail-size: 2.5vw;
+	--aside-list-item-thumbnail-play-btn-size: 1vw;
+	--aside-list-item-like-btn-size: 1.1vw
+}
+
+aside {
+	width: var(--aside-width);
+	height: var(--aside-height);
+	right: var(--aside-right);
+	position: fixed;
+	overflow-y: scroll;
+	outline: none;
+}
+
+aside::-webkit-scrollbar {
+	width: 0;
+}
+
+aside section {
+	margin-bottom: 5vh;
+}
+
+aside section:last-child {
+	padding-bottom: 30vh;
+}
+
+aside p {
+	margin: 0;
+}
+
+.aside-section-header {
+	position: relative;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding-bottom: var(--aside-header-pb);
+}
+
+.aside-section-header h1 {
+	font-size: var(--aside-header-h1-font-size);
+	padding: 0;
+	margin: 0;
+}
+
+.aside-list-container {
+	flex-direction: column;
+}
+
+.aside-list-item {
+	display: flex;
+	align-items: center;
+	position: relative;
+	margin-bottom: var(--aside-list-item-mb);
+	padding: var(--aside-list-item-padding);
+}
+
+.aside-list-item:last-child {
+	margin-bottom: 0;
+}
+
+.aside-list-item .card-info p a {
+	text-decoration: underline;
+}
+
+.aside-list-item > p,
+.aside-list-item .card-info p a {
+	font-size: var(--aside-list-item-sub-info-font-size);
+}
+
+.aside-list-item .thumbnail {
+	width: var(--aside-list-item-thumbnail-size);
+	height: var(--aside-list-item-thumbnail-size);
+	margin-left: 1vw;
+	font-size: var(--aside-list-item-thumbnail-play-btn-size);
+}
+
+.thumbnail img {
+	border-radius: 3px;
+}
+
+.aside-list-item i.fa-heart {
+	font-size: var(--aside-list-item-like-btn-size);
+}
+
+
+/*====== Music Controls Panel Styling ======*/
+
+@keyframes control-panel-entry {
+	0% {
+		bottom: -10vh;
+	}
+
+	23%,
+	100% {
+		bottom: 0;
+	}
+}
+
+.music-control-panel {
+	--control-panel-width: 100%;
+	--control-panel-height: 9vh;
+	--control-panel-bg-color: #3a3a3a;
+	--control-panel-z-index: 1000;
+	--control-panel-font-size: 1.6vh;
+	--control-panel-font-color: rgb(160, 160, 160);
+
+	--control-panel-card-container-width: 30vh;
+	--control-panel-card-container-ml: 6.4vw;
+	--control-panel-thumbnail-size: 6vh;
+	--control-panel-card-info-width: 50%;
+	--control-panel-card-info-margin: 0 2vh;
+	--control-panel-card-info-title-font-size: 2vh; 
+	--control-panel-sub-info-font-size: 1.2vh; 
+	--control-panel-card-utility-width: 5vh;
+
+	--main-controls-container-height: 75%;
+	--main-controls-margin: 0 0.8vw;
+	--main-controls-play-btn-font-size: 3.5vh;
+	--main-controls-play-btn-font-color: white;
+	--main-controls-time-font-size: 0.6vw;
+	--main-controls-slider-width: 25vw;
+	--main-controls-slider-margin: auto 1vw;
+
+	--control-panel-utilities-container-mr: 6.4vw;
+	--control-panel-utilities-icon-mr: 1vw;
+	--control-panel-utilities-slider-width: 8vw;
+	--control-panel-utilities-slider-margin: 0 1vw 0 0.5vw;
+}
+
+.music-control-panel {
+	position: fixed;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	width: var(--control-panel-width);
+	height: var(--control-panel-height);
+	background-color: var(--control-panel-bg-color);
+	z-index: var(--control-panel-z-index);
+	animation: control-panel-entry 3s ease-in;
+}
+
+.music-control-panel p {
+	margin: 0;
+	padding: 0;
+}
+
+.music-control-panel i,
+.music-control-panel .card-info a,
+.music-timeline p {
+	color: var(--control-panel-font-color);
+	font-size: var(--control-panel-font-size);
+}
+
+/* song details part of the control panel */
+.music-control-panel .card-container {
+	align-items: center;
+	justify-content: unset;
+	width: var(--control-panel-card-container-width);
+	margin-left: var(--control-panel-card-container-ml);
+}
+
+.music-control-panel .card-container img {
+	width: var(--control-panel-thumbnail-size);
+	height: var(--control-panel-thumbnail-size);
+	margin-right: var(--control-panel-thumbnail-mr);
+	border-radius: 3px;
+}
+
+.music-control-panel .card-info {
+	width: var(--control-panel-card-info-width);
+	margin: var(--control-panel-card-info-margin);
+}
+
+.music-control-panel .card-info b {
+	display: block;
+	width: inherit;
+}
+
+.music-control-panel .card-info > p:first-child {
+	font-size: var(--control-panel-card-info-title-font-size);
+}
+
+.music-control-panel .card-info a p {
+	text-decoration: underline;
+	font-size: var(--control-panel-sub-info-font-size);
+	font-weight: 400;
+}
+
+.music-control-panel .card-utility {
+	flex-direction: row;
+	justify-content: space-between;
+	width: var(--control-panel-card-utility-width);
+}
+
+/* music controls of the control panel */
+.music-controls-container {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-evenly;
+	align-items: center;
+	height: var(--main-controls-container-height);
+}
+
+.basic-controls {
+	display: flex;
+	align-items: center;
+}
+
+.basic-controls i {
+	margin: var(--main-controls-margin);
+}
+
+.basic-controls span i {
+	font-size: var(--main-controls-play-btn-font-size);
+	color: var(--main-controls-play-btn-font-color);
+}
+
+#control-panel-play-switch:checked + .control-panel-play-pause-icons .fa-circle-pause,
+.control-panel-play-pause-icons .fa-circle-play {
+	display: none;
+}
+
+#control-panel-play-switch:checked+.control-panel-play-pause-icons .fa-circle-play {
+	display: block;
+}
+
+
+.music-timeline {
+	display: flex;
+}
+
+.music-timeline p {
+	font-size: var(--main-controls-time-font-size);
+}
+
+.music-slider {
+	width: var(--main-controls-slider-width);
+	margin: var(--main-controls-slider-margin);
+}
+
+
+/* utilities of the control panel */
+.panel-utilities-container {
+	margin-right: var(--control-panel-utilities-container-mr);
+	display: flex;
+	align-items: center;
+}
+
+.panel-utilities-container > i {
+	margin-right: var(--control-panel-utilities-icon-mr);
+}
+
+.panel-utilities-container span {
+	display: flex;
+	align-items: center;
+}
+
+.volume-slider {
+	width: var(--control-panel-utilities-slider-width);
+	margin: var(--control-panel-utilities-slider-margin);
+}
+
+
+
+/*===== Tablet Devices =====*/
+@media (max-width: 991px) {
+
+	nav {
+		--nav-banner-logo-size: 7vw;
+		--nav-height: 10vw;
+		--nav-padding: 0 5vw 4vw;
+		--nav-icon-size: 2.4vw;
+		--right-nav-item-ml: 5vw;
+		--left-nav-item-mr: 3.2vw;
+		--left-nav-item-font-size: 0.8vw;
+
+		--nav-search-bar-width: 35vw;
+		--nav-search-bar-height: 4.5vw;
+		--nav-search-bar-top: 20%;
+		--nav-search-bar-left: 27%;
+		--nav-search-bar-padding: 0 1.5vw;
+		--nav-search-bar-font-size: 1.5vw;
+
+		--nav-user-profile-size: 5vw;
+	}
+
+	.left-nav-item:nth-child(2), 
+	.left-nav-item:nth-child(3) {
+		display: none;
+	}
+
+	.search-bar {
+		position: absolute;
+		top: var(--nav-search-bar-top);
+		left: var(--nav-search-bar-left);
+	}
+
+	/* menu */
+	.menu-container {
+		--menu-item-width: 18vw;
+		--menu-item-padding: 0 1vw;
+		--menu-item-hover-bg: #c5c5c5;
+		--menu-item-div-height: 4.5vw;
+		--menu-item-div-pl: 2vw;
+		--menu-item-font-size: 1.5vw;
+	}
+
+	/* thumbnail */
+	.thumbnail {
+		--thumbnail-audio-ml: 4.2vw;
+	}
+
+	/* cards */
+	.card-container {
+		--card-info-title-font-size: 1.7vw;
+		--card-info-margin: 0 2vw;
+	}
+
+	/* main content */
+	#content {
+		--main-content-width: 85%;
+		--main-content-margin: 16vw auto;
+		flex-direction: column;
+	}
+
+	/* main section */
+	main {
+		--main-section-width: 100%;
+		--main-section-sub-section-mb: 5%;
+		--main-section-sub-section-h2-font-size: 2.6vw;
+		--main-section-sub-section-h2-mb: 2.2vw;
+
+		--horizontal-list-width: 94vw;
+		--horizontal-list-ml: -7vw;
+		--horizontal-list-mr: 7vw;
+		--horizontal-list-pl: 5.5vw;
+		--horizontal-list-item-margin: auto 1.5vw;
+		--horizontal-list-last-item-mr: 7.5vw;
+	}
+
+	/* aside */
+	aside {
+		--aside-right: 0;
+		--aside-position: fixed;
+
+		--aside-header-pb: 3vw;
+		--aside-header-h1-font-size: 2.8vw;
+	}
+
+	.aside-list-container {
+		align-items: center;
+	}
+
+	/* music controls panel */
+	.music-control-panel {
+		--control-panel-height: 8vh;
+
+		--control-panel-card-container-width: 18vh;
+		--control-panel-card-container-ml: 7.5vw;
+		--control-panel-card-info-width: 80%;
+		--control-panel-card-utility-width: 20vh;
+
+		--main-controls-container-height: 75%;
+		--main-controls-margin: 0 1.2vw;
+
+		--mobile-panel-utilities-width: 10.5rem;
+		--mobile-panel-utilities-mr: 7.8vw;
+		--mobile-panel-utilities-time-size: 1.3rem;
+		--mobile-panel-utilities-menu-btn-size: 2rem;
+		--mobile-panel-utilities-menu-container-bottom: 5.5vw;
+		--mobile-panel-utilities-menu-container-right: 7.7vw;
+	}
+
+	.music-control-panel .card-utility,
+	.music-control-panel .music-timeline,
+	.music-control-panel .panel-utilities-container {
+		display: none;
+	}
+
+	/* horizontal list */
+	.mobile-horizontal-list {
+		overflow-x: auto;
+		width: var(--horizontal-list-width);
+		margin-left: var(--horizontal-list-ml);
+		margin-right: var(--horizontal-list-mr);
+		padding-left: var(--horizontal-list-pl);
+	}
+
+	.mobile-horizontal-list-item {
+		margin: var(--horizontal-list-item-margin);
+	}
+
+	.mobile-horizontal-list-item:last-child {
+		margin-right: var(--horizontal-list-last-item-mr);
+	}
+
+	.mobile-horizontal-list::-webkit-scrollbar-thumb:horizontal {
+		display: none;
+	}
+
+	/* time and more options */
+	.mobile-panel-utilities {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		width: var(--mobile-panel-utilities-width);
+		margin-right: var(--mobile-panel-utilities-mr);
+	}
+
+	.mobile-panel-utilities>p {
+		font-size: var(--mobile-panel-utilities-time-size);
+	}
+
+	.mobile-panel-utilities i {
+		font-size: var(--mobile-panel-utilities-menu-btn-size);
+	}
+
+	.mobile-panel-utilities .menu-container {
+		bottom: var(--mobile-panel-utilities-menu-container-bottom);
+		right: var(--mobile-panel-utilities-menu-container-right);
+	}
+
+	.mobile-panel-utilities>i:focus+.menu-container {
+		display: block;
+	}
+
+}
+
+
+/*===== Mobile Devices =====*/
+@media (max-width: 767px) {
+
+	nav {
+		--nav-banner-logo-size: 14vw;
+		--nav-height: 20vw;
+		--nav-padding: 0 4vw 6vw;
+		--nav-icon-size: 4.16vw;
+		--right-nav-item-ml: 5vw;
+		--left-nav-item-mr: 3.2vw;
+		--left-nav-item-font-size: 0.8vw;
+
+		--nav-search-bar-width: 40vw;
+		--nav-search-bar-height: 8vw;
+		--nav-search-bar-left: 21%;
+		--nav-search-bar-padding: 0 2vw;
+		--nav-search-bar-font-size: 2.88vw;
+
+		--nav-user-profile-size: 9vw;
+	}
+
+
+	/* menu */
+	.menu-container {
+		--menu-item-width: 22vw;
+		--menu-item-div-height: 6vw;
+		--menu-item-div-pl: 2.3vw;
+		--menu-item-font-size: 1.9vw;
+	}
+
+	/* cards */
+	.card-container {
+		--card-info-title-font-size: 2.6vw;
+		--card-menu-top: 2.5vw;
+		--card-info-margin: 0 3vw;
+	}
+
+	/* main content */
+	#content {
+		--main-content-margin: 26vw auto;
+	}
+
+	/* main section */
+	main {
+		--main-section-sub-section-mb: 10%;
+		--main-section-sub-section-h2-font-size: 4vw;
+		--main-section-sub-section-h2-mb: 3.5vw;
+	}
+
+	/* aside */
+	aside {
+		--aside-header-h1-font-size: 4.9vw;
+	}
+
+	/* music controls panel */
+	.music-control-panel {
+		--control-panel-card-container-width: 15vh;
+		--control-panel-card-container-ml: 7.4vw;
+		--control-panel-card-info-title-font-size: 1.5vh;
+		--control-panel-card-info-width: 50%;
+
+		--mobile-panel-utilities-width: 8.3rem;
+		--mobile-panel-utilities-time-size: 1rem;
+		--mobile-panel-utilities-menu-container-bottom: 10vw;
+	}
+
+}
+
+
+@media (max-width: 320px) {
+	
+	.music-control-panel {
+		display: none;
+	}
+
+}

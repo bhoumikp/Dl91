@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>dl91 - Music Player</title>
+	<link rel="stylesheet" href="assets/css/styles.css">
+	<link rel="stylesheet" href="assets/css/playlist-styles.css">
+	<link rel="stylesheet" href="assets/css/home-styles.css">
+	<script src="https://kit.fontawesome.com/b3348ae33f.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+	<header>
+
+		<!-- Navigation Bar -->
+		<nav>
+			<div class="sub-nav">
+				<!-- Studio Logo -->
+				<a href="index.html" class="left-nav-item">
+					<img id="studio-banner-logo" src="assets/images/dark-studio-logo.png"
+						alt="studio logo for dark mode">
+				</a>
+
+				<a class="left-nav-item" href="index.html">
+					<p>Home</p>
+				</a>
+
+				<a class="left-nav-item" href="#">
+					<p>Favourites</p>
+				</a>
+
+			</div>
+
+			<div class="sub-nav">
+				<!-- Search Bar -->
+				<div class="right-nav-item search-bar">
+					<i class="fa-solid fa-magnifying-glass"></i>
+					<input type="text" placeholder="Search">
+					<i class="fa-solid fa-microphone"></i>
+				</div>
+
+				<!-- Notification Icon -->
+				<i class="right-nav-item fa-solid fa-bell"></i>
+
+				<!-- Profile Picture -->
+				<span class="right-nav-item user-profile">
+					<img src="assets/images/user-profile.png" alt="user profile picture">
+				</span>
+			</div>
+
+		</nav>
+
+	</header>
+
+	<div id="content">
+		<main>
+
+			<div id="mobile-page-navigator" hidden>
+				<a href="index.html"><u>Home</u> &nbsp; </a>
+				<span> &gt; &nbsp; Aditya Rikhari</span>
+			</div>
+
+			<!-- About Artist of The Playlist -->
+			<section id="about-artist">
+				<div class="artist-image">
+					<img src="assets/images/artists/adity-rikhari.png" alt="aditya-rikhari-artist-photo">
+				</div>
+
+				<div class="artist-bio-container">
+					<div class="artist-details">
+						<div class="artist-info">
+							<span>
+								<p><b>Aditya Rikhari</b></p>
+								<p><b>Indian Pop</b></p>
+							</span>
+							<p><b>4,86,499</b> Followers</p>
+						</div>
+
+						<p class="artist-description">Out of the scores of independent Indian singer-songwriters to have
+							emerged during the pandemic, Uttarakhand-born, New
+							Delhi-based Aditya Rikhari is one of the few to have gathered a dedicated fanbase since
+							making his debut in early 2020.
+							The composer’s amiable brand of romantic Hindi pop, exemplified by the light and breezy
+							“Faasle”, has garnered millions
+							of streams on the strength of his emotive vocals and relatable lyrics.
+						</p>
+					</div>
+
+					<div class="artist-utility-container">
+						<div class="artist-utility-actions">
+							<div class="play-all-btn">
+								<p><b>Play All</b></p>
+							</div>
+
+							<p><b>Follow</b></p>
+						</div>
+
+						<p><b>247 Tracks | 128 Albums</b></p>
+					</div>
+				</div>
+			</section>
+
+			<!-- Playlist Songs List -->
+			<section id="playlist-songs">
+				<ul>
+					<li class="playlist-songs-list-item">
+						<div class="playlist-song-container">
+							<div class="playlist-song-details">
+								<p>01</p>
+
+								<div class="thumbnail">
+									<img src="assets/images/songs/aditya-rikhari/faasle.png" alt="fassle-cover">
+									<div class="overlay">
+										<i class="fa-solid fa-play"></i>
+										<audio controls preload="metadata">
+											<source src="assets/audio/aditya-rikhari/faasle.mp3" type="audio/mp3" />
+										</audio>
+									</div>
+								</div>
+
+								<div class="playlist-song-info">
+									<p><b>Fassle</b></p>
+									<p>Adity Rikhari</p>
+								</div>
+							</div>
+
+							<span>
+								<p>3:41</p>
+							</span>
+						</div>
+
+						<div class="playlist-song-utility-container">
+							<i class="fa-regular fa-heart"></i>
+							<i class="fa-solid fa-circle-down"></i>
+						</div>
+					</li>
+
+					<li class="playlist-songs-list-item">
+						<div class="playlist-song-container">
+							<div class="playlist-song-details">
+								<p>02</p>
+
+								<div class="thumbnail">
+									<img src="assets/images/songs/aditya-rikhari/sahiba.png" alt="sahiba-cover">
+									<div class="overlay">
+										<i class="fa-solid fa-play"></i>
+										<audio controls preload="metadata">
+											<source src="assets/audio/aditya-rikhari/sahiba.mp3" type="audio/mp3" />
+										</audio>
+									</div>
+								</div>
+
+								<div class="playlist-song-info">
+									<p><b>Sahiba</b></p>
+									<p>Adity Rikhari</p>
+								</div>
+							</div>
+
+							<span>
+								<p>3:10</p>
+							</span>
+						</div>
+
+						<div class="playlist-song-utility-container">
+							<i class="fa-regular fa-heart"></i>
+							<i class="fa-solid fa-circle-down"></i>
+						</div>
+					</li>
+
+					<li class="playlist-songs-list-item">
+						<div class="playlist-song-container">
+							<div class="playlist-song-details">
+								<p>03</p>
+
+								<div class="thumbnail">
+									<img src="assets/images/songs/aditya-rikhari/teri-yaad.png" alt="teri-yaad-cover">
+									<div class="overlay">
+										<i class="fa-solid fa-play"></i>
+										<audio controls preload="metadata">
+											<source src="assets/audio/aditya-rikhari/teri-yaad.mp3" type="audio/mp3" />
+										</audio>
+									</div>
+								</div>
+
+								<div class="playlist-song-info">
+									<p><b>Teri Yaad</b></p>
+									<p>Adity Rikhari</p>
+								</div>
+							</div>
+
+							<span>
+								<p>3:50</p>
+							</span>
+						</div>
+
+						<div class="playlist-song-utility-container">
+							<i class="fa-regular fa-heart"></i>
+							<i class="fa-solid fa-circle-down"></i>
+						</div>
+					</li>
+
+					<li class="playlist-songs-list-item">
+						<div class="playlist-song-container">
+							<div class="playlist-song-details">
+								<p>04</p>
+
+								<div class="thumbnail">
+									<img src="assets/images/songs/aditya-rikhari/samjho-na.png" alt="samjho-na-cover">
+									<div class="overlay">
+										<i class="fa-solid fa-play"></i>
+										<audio controls preload="metadata">
+											<source src="assets/audio/aditya-rikhari/samjho-na.mp3" type="audio/mp3" />
+										</audio>
+									</div>
+								</div>
+
+								<div class="playlist-song-info">
+									<p><b>Samjho Na</b></p>
+									<p>Adity Rikhari</p>
+								</div>
+							</div>
+
+							<span>
+								<p>2:52</p>
+							</span>
+						</div>
+
+						<div class="playlist-song-utility-container">
+							<i class="fa-regular fa-heart"></i>
+							<i class="fa-solid fa-circle-down"></i>
+						</div>
+					</li>
+
+					<li class="playlist-songs-list-item">
+						<div class="playlist-song-container">
+							<div class="playlist-song-details">
+								<p>05</p>
+
+								<div class="thumbnail">
+									<img src="assets/images/songs/aditya-rikhari/husn.png" alt="husn-cover">
+									<div class="overlay">
+										<i class="fa-solid fa-play"></i>
+										<audio controls preload="metadata">
+											<source src="assets/audio/aditya-rikhari/husn.mp3" type="audio/mp3" />
+										</audio>
+									</div>
+								</div>
+
+								<div class="playlist-song-info">
+									<p><b>Husn</b></p>
+									<p>Anuv Jain</p>
+								</div>
+							</div>
+
+							<span>
+								<p>3:37</p>
+							</span>
+						</div>
+
+						<div class="playlist-song-utility-container">
+							<i class="fa-regular fa-heart"></i>
+							<i class="fa-solid fa-circle-down"></i>
+						</div>
+					</li>
+
+					<li class="playlist-songs-list-item">
+						<div class="playlist-song-container">
+							<div class="playlist-song-details">
+								<p>06</p>
+
+								<div class="thumbnail">
+									<img src="assets/images/songs/aditya-rikhari/gul.png" alt="gul-cover">
+									<div class="overlay">
+										<i class="fa-solid fa-play"></i>
+										<audio controls preload="metadata">
+											<source src="assets/audio/aditya-rikhari/gul.mp3" type="audio/mp3" />
+										</audio>
+									</div>
+								</div>
+
+								<div class="playlist-song-info">
+									<p><b>Gul</b></p>
+									<p>Anuv Jain</p>
+								</div>
+							</div>
+
+							<span>
+								<p>3:37</p>
+							</span>
+						</div>
+
+						<div class="playlist-song-utility-container">
+							<i class="fa-regular fa-heart"></i>
+							<i class="fa-solid fa-circle-down"></i>
+						</div>
+					</li>
+
+					<li class="playlist-songs-list-item">
+						<div class="playlist-song-container">
+							<div class="playlist-song-details">
+								<p>07</p>
+
+								<div class="thumbnail">
+									<img src="assets/images/songs/aditya-rikhari/kya-karein.png" alt="kya-karein-cover">
+									<div class="overlay">
+										<i class="fa-solid fa-play"></i>
+										<audio controls preload="metadata">
+											<source src="assets/audio/aditya-rikhari/kya-karein.mp3" type="audio/mp3" />
+										</audio>
+									</div>
+								</div>
+
+								<div class="playlist-song-info">
+									<p><b>Kya Karein</b></p>
+									<p>Adity Rikhari</p>
+								</div>
+							</div>
+
+							<span>
+								<p>2:38</p>
+							</span>
+						</div>
+
+						<div class="playlist-song-utility-container">
+							<i class="fa-regular fa-heart"></i>
+							<i class="fa-solid fa-circle-down"></i>
+						</div>
+					</li>
+
+					<li class="playlist-songs-list-item">
+						<div class="playlist-song-container">
+							<div class="playlist-song-details">
+								<p>08</p>
+
+								<div class="thumbnail">
+									<img src="assets/images/songs/aditya-rikhari/nasamajh.png" alt="nasamajh-cover">
+									<div class="overlay">
+										<i class="fa-solid fa-play"></i>
+										<audio controls preload="metadata">
+											<source src="assets/audio/aditya-rikhari/nasamajh.mp3" type="audio/mp3" />
+										</audio>
+									</div>
+								</div>
+
+								<div class="playlist-song-info">
+									<p><b>Nasamajh</b></p>
+									<p>Adity Rikhari</p>
+								</div>
+							</div>
+
+							<span>
+								<p>4:09</p>
+							</span>
+						</div>
+
+						<div class="playlist-song-utility-container">
+							<i class="fa-regular fa-heart"></i>
+							<i class="fa-solid fa-circle-down"></i>
+						</div>
+					</li>
+				</ul>
+			</section>
+		</main>
+
+		<!-- Side Bar -->
+		<aside class="playlist-side-bar">
+
+			<section id="similar-artists">
+				<div class="aside-section-header">
+					<h1>Similar Artists</h1>
+					<a href="index.html#popular-artists">
+						<p>View All</p>
+					</a>
+				</div>
+
+				<ul class="card-container similar-artist-container">
+					<li class="card-item">
+						<div class="thumbnail">
+							<img src="assets/images/artists/seedhe-maut.png" alt="seedhe-maut-artist-photo">
+							<div class="overlay" tabindex="1">
+								<a href="seedhe-maut-playlist.html">
+									<i class="fa-solid fa-play"></i>
+								</a>
+							</div>
+						</div>
+
+						<div class="card-info">
+							<p>Seedhe Maut</p>
+							<p>Indian Hip Hop</p>
+						</div>
+
+						<div class="card-utility">
+							<i class="fa-solid fa-ellipsis" tabindex="0"></i>
+							<ul class="menu-container">
+								<li class="menu-item">
+									<div>
+										<p>View Artist</p>
+									</div>
+								</li>
+								<li class="menu-item">
+									<div>
+										<p>Add to Queue</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</li>
+
+					<li class="card-item">
+						<div class="thumbnail">
+							<img src="assets/images/artists/divine.png" alt="divine-artist-photo">
+							<div class="overlay" tabindex="1">
+								<a href="divine-playlist.html">
+									<i class="fa-solid fa-play"></i>
+								</a>
+							</div>
+						</div>
+
+						<div class="card-info">
+							<p>Divine</p>
+							<p>Indian Hip Hop</p>
+						</div>
+
+						<div class="card-utility">
+							<i class="fa-solid fa-ellipsis" tabindex="0"></i>
+							<ul class="menu-container">
+								<li class="menu-item">
+									<div>
+										<p>View Artist</p>
+									</div>
+								</li>
+								<li class="menu-item">
+									<div>
+										<p>Add to Queue</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</li>
+
+					<li class="card-item">
+						<div class="thumbnail">
+							<img src="assets/images/artists/yashraj.png" alt="yashraj-artist-photo">
+							<div class="overlay" tabindex="1">
+								<a href="yashraj-playlist.html">
+									<i class="fa-solid fa-play"></i>
+								</a>
+							</div>
+						</div>
+
+						<div class="card-info">
+							<p>Yasharaj</p>
+							<p>Indian Hip Hop</p>
+						</div>
+
+						<div class="card-utility">
+							<i class="fa-solid fa-ellipsis" tabindex="0"></i>
+							<ul class="menu-container">
+								<li class="menu-item">
+									<div>
+										<p>View Artist</p>
+									</div>
+								</li>
+								<li class="menu-item">
+									<div>
+										<p>Add to Queue</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</li>
+				</ul>
+			</section>
+
+			<section id="recently-played">
+				<div class="aside-section-header">
+					<h1>Recently Played</h1>
+					<p>View All</p>
+				</div>
+
+				<ul class="card-container aside-list-container">
+
+					<li class="aside-list-item">
+						<p>01</p>
+						<div class="thumbnail">
+							<img src="assets/images/songs/aditya-rikhari/husn.png" alt="husn-cover">
+							<div class="overlay">
+								<i class="fa-solid fa-play"></i>
+								<audio controls preload="metadata">
+									<source src="assets/audio/aditya-rikhari/husn.mp3" type="audio/mp3" />
+								</audio>
+							</div>
+						</div>
+						<div class="card-info">
+							<p>Husn</p>
+							<p style="font-weight: 400;"><a href="#">Aditya Rikhari</a></p>
+						</div>
+						<i class="fa-regular fa-heart"></i>
+					</li>
+
+					<li class="aside-list-item">
+						<p>02</p>
+						<div class="thumbnail">
+							<img src="assets/images/songs/aditya-rikhari/gul.png" alt="gul-cover">
+							<div class="overlay">
+								<i class="fa-solid fa-play"></i>
+								<audio controls preload="metadata">
+									<source src="assets/audio/aditya-rikhari/gul.mp3" type="audio/mp3" />
+								</audio>
+							</div>
+						</div>
+						<div class="card-info">
+							<p>Gul</p>
+							<p style="font-weight: 400;"><a href="#">Aditya Rikhari</a></p>
+						</div>
+						<i class="fa-regular fa-heart"></i>
+					</li>
+
+					<li class="aside-list-item">
+						<p>03</p>
+						<div class="thumbnail">
+							<img src="assets/images/songs/yashraj/ruh.png" alt="ruh-cover">
+							<div class="overlay">
+								<i class="fa-solid fa-play"></i>
+								<audio controls preload="metadata">
+									<source src="assets/audio/yashraj/ruh.mp3" type="audio/mp3" />
+								</audio>
+							</div>
+						</div>
+						<div class="card-info">
+							<p>Ruh</p>
+							<p style="font-weight: 400;"><a href="#">Yashraj</a></p>
+						</div>
+						<i class="fa-regular fa-heart"></i>
+					</li>
+
+					<li class="aside-list-item">
+						<p>04</p>
+						<div class="thumbnail">
+							<img src="assets/images/songs/seedhe-maut/do-guna.png" alt="do-guna-cover">
+							<div class="overlay">
+								<i class="fa-solid fa-play"></i>
+								<audio controls preload="metadata">
+									<source src="assets/audio/seedhe-maut/do-guna.mp3" type="audio/mp3" />
+								</audio>
+							</div>
+						</div>
+						<div class="card-info">
+							<p>Do Guna</p>
+							<p style="font-weight: 400;"><a href="#">Seedhe Maut</a></p>
+						</div>
+						<i class="fa-regular fa-heart"></i>
+					</li>
+
+					<li class="aside-list-item">
+						<p>05</p>
+						<div class="thumbnail">
+							<img src="assets/images/songs/divine/punya-paap.png" alt="satya-cover">
+							<div class="overlay">
+								<i class="fa-solid fa-play"></i>
+								<audio controls preload="metadata">
+									<source src="assets/audio/divine/satya.mp3" type="audio/mp3" />
+								</audio>
+							</div>
+						</div>
+						<div class="card-info">
+							<p>Satya</p>
+							<p style="font-weight: 400;"><a href="#">Divine</a></p>
+						</div>
+						<i class="fa-regular fa-heart"></i>
+					</li>
+
+					<li class="aside-list-item">
+						<p>06</p>
+						<div class="thumbnail">
+							<img src="assets/images/songs/aditya-rikhari/nasamajh.png" alt="nasamajh-cover">
+							<div class="overlay">
+								<i class="fa-solid fa-play"></i>
+								<audio controls preload="metadata">
+									<source src="assets/audio/aditya-rikhari/nasamajh.mp3" type="audio/mp3" />
+								</audio>
+							</div>
+						</div>
+						<div class="card-info">
+							<p>Nasamajh</p>
+							<p style="font-weight: 400;"><a href="#">Aditya Rikhari</a></p>
+						</div>
+						<i class="fa-regular fa-heart"></i>
+					</li>
+
+					<li class="aside-list-item">
+						<p>07</p>
+						<div class="thumbnail">
+							<img src="assets/images/songs/yashraj/hausla.png" alt="hausla-cover">
+							<div class="overlay">
+								<i class="fa-solid fa-play"></i>
+								<audio controls preload="metadata">
+									<source src="assets/audio/yashraj/hausla.mp3" type="audio/mp3" />
+								</audio>
+							</div>
+						</div>
+						<div class="card-info">
+							<p>Hausla</p>
+							<p style="font-weight: 400;"><a href="#">Yashraj</a></p>
+						</div>
+						<i class="fa-regular fa-heart"></i>
+					</li>
+
+					<li class="aside-list-item">
+						<p>08</p>
+						<div class="thumbnail">
+							<img src="assets/images/songs/aditya-rikhari/kya-karein.png" alt="kya-karein-cover">
+							<div class="overlay">
+								<i class="fa-solid fa-play"></i>
+								<audio controls preload="metadata">
+									<source src="assets/audio/aditya-rikhari/kya-karein.mp3" type="audio/mp3" />
+								</audio>
+							</div>
+						</div>
+						<div class="card-info">
+							<p>Kya Karein</p>
+							<p style="font-weight: 400;"><a href="#">Adity Rikhari</a></p>
+						</div>
+						<i class="fa-regular fa-heart"></i>
+					</li>
+
+					<li class="aside-list-item">
+						<p>09</p>
+						<div class="thumbnail">
+							<img src="assets/images/songs/divine/akela.png" alt="akela-cover">
+							<div class="overlay">
+								<i class="fa-solid fa-play"></i>
+								<audio controls preload="metadata">
+									<source src="assets/audio/divine/akela.mp3" type="audio/mp3" />
+								</audio>
+							</div>
+						</div>
+						<div class="card-info">
+							<p>Akela</p>
+							<p style="font-weight: 400;"><a href="#">Divine</a></p>
+						</div>
+						<i class="fa-regular fa-heart"></i>
+					</li>
+
+					<li class="aside-list-item">
+						<p>10</p>
+						<div class="thumbnail">
+							<img src="assets/images/songs/divine/3_59-am.png" alt="3_59-am-cover">
+							<div class="overlay">
+								<i class="fa-solid fa-play"></i>
+								<audio controls preload="metadata">
+									<source src="assets/audio/divine/3_59-am.mp3" type="audio/mp3" />
+								</audio>
+							</div>
+						</div>
+						<div class="card-info">
+							<p>3:59Am</p>
+							<p style="font-weight: 400;"><a href="#">Divine</a></p>
+						</div>
+						<i class="fa-regular fa-heart"></i>
+					</li>
+
+				</ul>
+			</section>
+
+
+		</aside>
+	</div>
+
+	<footer class="music-control-panel">
+		<div class="card-container">
+			<img src="assets/images/songs/divine/kohinoor.png" alt="kohinoor-divine-cover">
+			<div class="card-info">
+				<p>Kohinoor</p>
+				<a href="#">
+					<p>Divine</p>
+				</a>
+			</div>
+			<div class="card-utility">
+				<i class="fa-regular fa-heart"></i>
+				<i class="fa-solid fa-ban"></i>
+			</div>
+		</div>
+
+		<div class="music-controls-container">
+			<div class="basic-controls">
+				<i class="fa-solid fa-shuffle"></i>
+				<i class="fa-solid fa-backward-step"></i>
+				<span>
+					<input type="checkbox" id="control-panel-play-switch" hidden>
+					<label class="control-panel-play-pause-icons" for="control-panel-play-switch">
+						<i class="fa-regular fa-circle-pause" tabindex="0"></i>
+						<i class="fa-regular fa-circle-play" tabindex="0"></i>
+					</label>
+				</span>
+				<i class="fa-solid fa-forward-step"></i>
+				<i class="fa-solid fa-repeat"></i>
+			</div>
+			<div class="music-timeline">
+				<p>1:39</p>
+				<input class="music-slider" type="range" value="37">
+				<p>4:44</p>
+			</div>
+		</div>
+
+		<div class="panel-utilities-container">
+			<i class="fa-solid fa-list"></i>
+			<i class="fa-solid fa-computer"></i>
+			<span>
+				<i class="fa-solid fa-volume-high"></i>
+				<input class="volume-slider" type="range" value="20">
+			</span>
+			<i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+		</div>
+
+		<div class="mobile-panel-utilities">
+			<p>1:39 / 4:44</p>
+			<i class="fa-solid fa-ellipsis" tabindex="0"></i>
+			<ul class="menu-container">
+				<li class="menu-item">
+					<div>
+						<p>Change Device</p>
+					</div>
+				</li>
+				<li class="menu-item">
+					<div>
+						<p>View Queue</p>
+					</div>
+				</li>
+				<li class="menu-item">
+					<div>
+						<p>Add to Favourites</p>
+					</div>
+				</li>
+			</ul>
+		</div>
+	</footer>
+
+
+</body>
+
+</html>
